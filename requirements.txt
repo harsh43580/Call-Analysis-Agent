@@ -1,0 +1,8 @@
+pandas               # DataFrame operations for Excel/JSON
+openpyxl             # Reading .xlsx files
+streamlit            # UI layer
+python-magic         # File type detection
+pydub                # Audio-related checks (if needed)
+numpy                # Basic numeric support
+jsonschema           # (Optional) For structured JSON validation
+python-dotenv        # Environment variable management
